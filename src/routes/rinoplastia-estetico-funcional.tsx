@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { PageShell, PageHero, CtaBand } from "@/components/site/PageShell";
+import { PageShell, PageHero, CtaBand } from "../components/site/PageShell.tsx";
 import { Wind, Sparkles, ShieldCheck, Heart } from "lucide-react";
 
 export const Route = createFileRoute("/rinoplastia-estetico-funcional")({

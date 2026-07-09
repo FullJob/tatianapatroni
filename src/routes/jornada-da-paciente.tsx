@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { PageShell, PageHero, CtaBand } from "@/components/site/PageShell";
+import { PageShell, PageHero, CtaBand } from "../components/site/PageShell.tsx";
 import salaClinica from "@/assets/sala-clinica.png.asset.json";
 
 export const Route = createFileRoute("/jornada-da-paciente")({

@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { PageShell, CtaBand } from "@/components/site/PageShell";
+import { PageShell, CtaBand } from "../components/site/PageShell.tsx";
 import { SITE } from "@/lib/site";
 import heroDoctor from "@/assets/dra-tatiana-portrait.jpg";
 

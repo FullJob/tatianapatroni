@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
-import { PageShell, PageHero, CtaBand } from "@/components/site/PageShell";
+import { PageShell, PageHero, CtaBand } from "../components/site/PageShell.tsx";
 import { Star, ChevronRight } from "lucide-react";
 
 const ITEMS = [

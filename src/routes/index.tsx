@@ -17,12 +17,12 @@ import {
   Instagram,
   Facebook,
 } from "lucide-react";
-import { PageShell, CtaBand } from "@/components/site/PageShell";
+import { PageShell, CtaBand } from "../components/site/PageShell.tsx";
 import heroDoctor from "@/assets/dra-tatiana-portrait.jpg";
-import { HeroCarousel } from "@/components/site/HeroCarousel";
-import { VideoBand } from "@/components/site/VideoBand";
-import { Placeholder } from "@/components/site/Placeholder";
-import { Faq } from "@/components/site/Faq";
+import { HeroCarousel } from "../components/site/HeroCarousel.tsx";
+import { VideoBand } from "../components/site/VideoBand.tsx";
+import { Placeholder } from "../components/site/Placeholder.tsx";
+import { Faq } from "../components/site/Faq.tsx";
 import { SITE, whatsappUrl } from "@/lib/site";
 import clinic1 from "@/assets/clinic-1.jpg";
 import salaClinica from "@/assets/sala-clinica.png.asset.json";

@@ -1,8 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { PageShell, PageHero, CtaBand } from "@/components/site/PageShell";
-import { Faq } from "@/components/site/Faq";
+import { PageShell, PageHero, CtaBand } from "../components/site/PageShell.tsx";
+import { Faq } from "../components/site/Faq.tsx";
 import { Wind, Sparkles, Heart, ShieldCheck, ChevronRight } from "lucide-react";
-import { Placeholder } from "@/components/site/Placeholder";
+import { Placeholder } from "../components/site/Placeholder.tsx";
 
 export const Route = createFileRoute("/rinoplastia-curitiba")({
   head: () => ({

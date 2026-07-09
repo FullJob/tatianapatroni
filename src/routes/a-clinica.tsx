@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { PageShell, PageHero, CtaBand } from "@/components/site/PageShell";
-import { Placeholder } from "@/components/site/Placeholder";
+import { PageShell, PageHero, CtaBand } from "../components/site/PageShell.tsx";
+import { Placeholder } from "../components/site/Placeholder.tsx";
 import clinic1 from "@/assets/clinic-1.jpg";
 import clinic2 from "@/assets/clinic-2.jpg";
 

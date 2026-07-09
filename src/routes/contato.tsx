@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
-import { PageShell, PageHero } from "@/components/site/PageShell";
+import { PageShell, PageHero } from "../components/site/PageShell.tsx";
 import { SITE, whatsappUrl } from "@/lib/site";
 import { MapPin, Phone, Instagram, Facebook, Check } from "lucide-react";
 import { toast } from "sonner";

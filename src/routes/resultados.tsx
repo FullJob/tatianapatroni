@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { PageShell, PageHero, CtaBand } from "@/components/site/PageShell";
+import { PageShell, PageHero, CtaBand } from "../components/site/PageShell.tsx";
 import resultado1 from "@/assets/tati_antes_e_depois_1.png.asset.json";
 import resultado2 from "@/assets/tati_antes_e_depois_2.png.asset.json";
 import resultado3 from "@/assets/tati_antes_e_depois_3.png.asset.json";
